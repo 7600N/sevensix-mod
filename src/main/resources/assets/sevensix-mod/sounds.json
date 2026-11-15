@@ -1,0 +1,10 @@
+{
+  "pulse_heart": {
+    "sounds": [
+      {
+        "name": "sevensix-mod:pulse_heart",
+        "stream": true
+      }
+    ]
+  }
+}

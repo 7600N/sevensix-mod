@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sevensix-mod:chocolate_armor"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "sevensix-mod:chocolate_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "sevensix-mod:chocolate_armor"
+      }
+    ]
+  }
+}
